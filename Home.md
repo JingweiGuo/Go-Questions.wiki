@@ -19,7 +19,9 @@ Go中slice作为参数传递的一些“坑”:https://juejin.im/post/5a9f543a6f
 
 Defer:
 https://segmentfault.com/a/1190000006823652
+
 https://tiancaiamao.gitbooks.io/go-internals/content/zh/03.4.html
+
 https://qcrao.com/2019/02/12/how-to-keep-off-trap-of-defer/
 
 反射：
@@ -33,7 +35,10 @@ https://www.cnblogs.com/golove/p/5909541.html
 有个不太恰当的例子，可以把闭包看成是一个类，一个闭包函数调用就是实例化一个类。闭包在运行时可以有多个实例，它会将同一个作用域里的变量和常量捕获下来，无论闭包在什么地方被调用（实例化）时，都可以使用这些变量和常量。而且，闭包捕获的变量和常量是引用传递，不是值传递。
 
 https://www.sulinehk.com/post/golang-closure-details/#%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%BE%8B%E5%AD%90
+
 部分涉及：https://qcrao.com/2019/02/12/how-to-keep-off-trap-of-defer/ 
 
 内存对齐：
 http://www.imooc.com/article/269793?block_id=tuijian_wz 
+
+字符串拼接：https://www.flysnow.org/2018/10/28/golang-concat-strings-performance-analysis.html
