@@ -45,3 +45,5 @@ http://www.imooc.com/article/269793?block_id=tuijian_wz
 字符串拼接：https://www.flysnow.org/2018/10/28/golang-concat-strings-performance-analysis.html
 
 golang 中 sync.Mutex 和 sync.RWMutex: https://www.jianshu.com/p/679041bdaa39
+
+由浅入深聊聊Golang的sync.Map: https://juejin.im/post/5d36a7cbf265da1bb47da444
