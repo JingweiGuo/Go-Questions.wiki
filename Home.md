@@ -43,3 +43,5 @@ https://www.sulinehk.com/post/golang-closure-details/#%E7%AC%AC%E4%B8%80%E4%B8%A
 http://www.imooc.com/article/269793?block_id=tuijian_wz 
 
 字符串拼接：https://www.flysnow.org/2018/10/28/golang-concat-strings-performance-analysis.html
+
+golang 中 sync.Mutex 和 sync.RWMutex: https://www.jianshu.com/p/679041bdaa39
