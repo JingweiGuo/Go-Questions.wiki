@@ -61,3 +61,6 @@ https://segmentfault.com/a/1190000016412013
 https://www.jianshu.com/p/162f44022eb7
 
 go benchmark:https://www.flysnow.org/2017/05/21/go-in-action-go-benchmark-test.html
+
+go through:https://blog.csdn.net/hzwy23/article/details/82872223
+
