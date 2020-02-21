@@ -55,3 +55,7 @@ go逃逸分析： https://cloud.tencent.com/developer/article/1165660
 https://studygolang.com/articles/12444
 
 Go pprof性能调优： https://www.cnblogs.com/Dr-wei/p/11742414.html
+
+https://segmentfault.com/a/1190000016412013
+
+https://www.jianshu.com/p/162f44022eb7
