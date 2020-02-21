@@ -64,3 +64,5 @@ go benchmark:https://www.flysnow.org/2017/05/21/go-in-action-go-benchmark-test.h
 
 go through:https://blog.csdn.net/hzwy23/article/details/82872223
 
+GoGc:https://www.jdon.com/48706
+
