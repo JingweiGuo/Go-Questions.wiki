@@ -59,3 +59,5 @@ Go pprof性能调优： https://www.cnblogs.com/Dr-wei/p/11742414.html
 https://segmentfault.com/a/1190000016412013
 
 https://www.jianshu.com/p/162f44022eb7
+
+go benchmark:https://www.flysnow.org/2017/05/21/go-in-action-go-benchmark-test.html
