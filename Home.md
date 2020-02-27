@@ -2,6 +2,8 @@ Go 设计模式:https://books.studygolang.com/go-patterns/
 
 Go RPC 开发指南:https://books.studygolang.com/go-rpc-programming-guide/
 
+https://doc.oschina.net/grpc?t=56831
+
 Effective Go:https://bingohuang.gitbooks.io/effective-go-zh-en/content/
 
 Go语言高级编程: https://chai2010.gitbooks.io/advanced-go-programming-book/content/
