@@ -4,6 +4,10 @@ Go RPC 开发指南:https://books.studygolang.com/go-rpc-programming-guide/
 
 https://doc.oschina.net/grpc?t=56831
 
+protocol buffers: https://www.ibm.com/developerworks/cn/linux/l-cn-gpb/index.html
+
+https://developers.google.com/protocol-buffers/docs/overview
+
 Effective Go:https://bingohuang.gitbooks.io/effective-go-zh-en/content/
 
 Go语言高级编程: https://chai2010.gitbooks.io/advanced-go-programming-book/content/
