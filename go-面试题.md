@@ -7,3 +7,5 @@ Go面试题及详解：https://github.com/pibigstar/go-demo/tree/master/intervie
 Golang面试问题汇总：https://github.com/KeKe-Li/data-structures-questions/blob/master/src/chapter05/golang.01.md
 
 你遇到过哪些高质量的 Go 语言面试题？： https://www.zhihu.com/question/60952598
+
+有趣的go面试题：https://zhuanlan.zhihu.com/p/57969652
