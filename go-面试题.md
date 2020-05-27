@@ -4,7 +4,7 @@ Go面试题答案与解析：https://juejin.im/entry/5971bed66fb9a06bb21adf15#si
 
 Go面试题及详解：https://github.com/pibigstar/go-demo/tree/master/interview
 
-66 39 15 69
+15 39 66 67 69 76 77 78 88 90 92
 
 Golang面试问题汇总：https://github.com/KeKe-Li/data-structures-questions/blob/master/src/chapter05/golang.01.md
 
